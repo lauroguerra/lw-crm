@@ -1,0 +1,9 @@
+{
+  "name": "orlaone-imap-poller",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lê a caixa IMAP de registro (CCO) e envia os e-mails para o CRM do OrlaOne",
+  "scripts": { "start": "node poller.mjs", "once": "node poller.mjs --once" },
+  "dependencies": { "imapflow": "^1.0.164", "mailparser": "^3.7.1" }
+}
